@@ -1,0 +1,9 @@
+## Features
+* Calculates optimal 3D print speeds based on volumetric flow.
+* Supports custom line widths for Outer/Inner/Infill.
+* Fallback logic for default line widths.
+
+## Installation
+1. Download `OrcaSpeedCalc_Setup_v1.0.exe` below.
+2. Run the installer.
+3. Launch from your Start Menu.
